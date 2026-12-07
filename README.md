@@ -29,6 +29,14 @@ without code changes. Gearbox is one of four connected projects:
 (eval harness) and Pitwall (LLMOps); they run together as one system in
 [uv-ai-stack](https://github.com/Utsav0706/uv-ai-stack).
 
+## What it looks like
+
+The dashboard (requests, spend, cost vs quality per tier), a prompt sent from the Try it
+page with the model capped at the free local tier, and the Grafana dashboard Pitwall
+keeps for Gearbox's traffic. Recorded on 7 Dec 2026 from the system running locally with `stack up --ui` ([uv-ai-stack](https://github.com/Utsav0706/uv-ai-stack)).
+
+![Gearbox dashboard, a Try it request at tier S, and the Grafana dashboard](docs/images/gearbox_tour.gif)
+
 ## How it works
 
 ```mermaid
