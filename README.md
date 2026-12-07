@@ -107,7 +107,11 @@ client.messages.create(
 
 First real use: Scout through Gearbox cost 50% less per report and ran 34% faster on
 3 questions, covering the same key points; most of the saving came from a Haiku planner
-making smaller research plans ([`reports/scout.md`](reports/scout.md)). Only the two Claude tiers serve this endpoint (the local model can't do tool calls or
+making smaller research plans ([`reports/scout.md`](reports/scout.md)). On Scout's full
+50-question golden set, judged by [Dyno](https://github.com/Utsav0706/dyno), it cost 24% less a
+question at the same quality (task success 84% -> 86%, all 8 trick questions still
+refused), so [uv-ai-stack](https://github.com/Utsav0706/uv-ai-stack/blob/main/reports/i5-scout-via-gearbox.md)
+now runs Scout through Gearbox by default. Only the two Claude tiers serve this endpoint (the local model can't do tool calls or
 structured output reliably), and it is not cached. Errors from Anthropic pass through
 unchanged; overload, rate limits and 5xx are retried, then the other tier is tried.
 
